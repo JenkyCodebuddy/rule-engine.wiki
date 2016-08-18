@@ -9,7 +9,7 @@ Postman is een programma wat gebruikt wordt om requests naar een API te simulere
 
 Binnen de REST API zijn er verschillende endpoints waar requests naar gemaakt kunnen worden. De data die wordt meegestuurd met elke request moet in de headers staan.<br><br> In de volgende afbeelding staan alle huidige endpoints met de bijbehorende informatie: ![endpoints](http://puu.sh/qFLHr/463853b5b3.png)
 
-## Eerste requests
+## De eerste requests
 
 Hier zullen we een aantal requests laten zien die gemaakt kunnen worden met de REST api. 
 
