@@ -20,6 +20,23 @@ Hier zullen we een aantal requests laten zien die gemaakt kunnen worden met de R
 
 2. Vervolgens wordt er een verificationcode opgestuurd naar het emailadres wat is opgegeven. Deze code moet gebruikt worden om de user te verifiëren. Verfieren gebeurt door een POST te doen naar `/signup/verify`. De verificatiecode moet in de headers worden meegestuurd onder de key `verificationcode`. Daarnaast moet het gewenste wachtwoord van de gebruiker mee worden gestuurd onder de key `password`. Dit ziet er als volgt uit: ![post2](http://puu.sh/qFWe9/e5a856e542.png) Nu is er een nieuwe user aangemaakt met als email `testuser@test.com` en wachtwoord `test123`. 
 
+### Inloggen
+
+1. Om in te loggen met een nieuw aangemaakte user, moet er een POST gedaan worden naar `/login`. Bij deze request moet je het emailadres en het wachtwoord meesturen in de headers. Dit ziet er als volgt uit: ![post3](http://puu.sh/qFWDz/1bf37abf90.png)
+
+2. Zodra een gebruiker succesvol ingelogd is, krijgt hij als responseMessage een serie tekens terug. Dit is het token wat met elke request mee moet worden gestuurd. Aan de hand van dit token kan de REST api zien welke gebruiker een request maakt. Op deze manier kan er data van een gebruiker worden opgehaald.
+
+### Voorbeeld request met token
+
+1. Nu een token verkregen is, kunnen er requests gedaan worden naar verschillende endpoints (zoals te zien valt in het excel sheet helemaal bovenaan de pagina). We zullen als voorbeeld een request doen naar `/profile`. Hier krijgen we allemaal verschillende data terug van een gebruiker die van belang zijn voor zijn profiel. Het enige wat er mee moet worden gestuurd in de headers, is het token. De request ziet er dan als volgt uit: ![get](http://puu.sh/qFWTZ/adb2a000a6.png)  
+De JSON voor het grootste gedeelte leeg, omdat de gebruiker net is aangemaakt. Aan de responsecode is te zien dat de request gelukt is. <br><br> Op deze manier kunnen er requests gedaan worden naar de endpoints binnen de REST api.
+
+
+
+
+
+
+
 
 
 
