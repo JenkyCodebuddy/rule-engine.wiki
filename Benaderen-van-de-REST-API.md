@@ -29,7 +29,7 @@ Hier zullen we een aantal requests laten zien die gemaakt kunnen worden met de R
 ### Voorbeeld request met token
 
 1. Nu een token verkregen is, kunnen er requests gedaan worden naar verschillende endpoints (zoals te zien valt in het excel sheet helemaal bovenaan de pagina). We zullen als voorbeeld een request doen naar `/profile`. Hier krijgen we allemaal verschillende data terug van een gebruiker die van belang zijn voor zijn profiel. Het enige wat er mee moet worden gestuurd in de headers, is het token. De request ziet er dan als volgt uit: ![get](http://puu.sh/qFWTZ/adb2a000a6.png)  
-De JSON voor het grootste gedeelte leeg, omdat de gebruiker net is aangemaakt. Aan de responsecode is te zien dat de request gelukt is. <br><br> Op deze manier kunnen er requests gedaan worden naar de endpoints binnen de REST api.
+De JSON voor het grootste gedeelte leeg, omdat de gebruiker net is aangemaakt. Aan de responsecode is te zien dat de request gelukt is. <br><br> Op deze manier kunnen er requests gedaan worden naar de andere endpoints binnen de REST api.
 
 
 
