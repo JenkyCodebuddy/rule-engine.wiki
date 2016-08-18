@@ -1,5 +1,3 @@
-# Home
-
 Dit is de wiki voor de Rest API van CodeBuddy. 
 
 ### Doel
