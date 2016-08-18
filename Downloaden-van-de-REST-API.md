@@ -8,4 +8,4 @@ De repository van de REST API op github is [hier](https://github.com/JenkyCodebu
 
 ## JAR
 
-Een JAR bestand van de REST API is te vinden in de _out_ folder
+Een JAR bestand van de REST API is te vinden in de _out_ folder.
