@@ -24,5 +24,5 @@ Navigeer naar `localhost:8081`. Als de REST API succesvol is opgestart krijg je 
 
 Het is mogelijk om de port te veranderen waarop de REST-API start. Dit kan nodig zijn als de port al in gebruik is, of als je gewoon een andere port wilt gebruiken. 
 
-Navigeer binnen het project naar _src/java/resources/application.properties_. Verander de waarde van `server.port=xxxx` naar de gewenste port.
+Navigeer binnen het project naar _src/main/resources/application.properties_. Verander de waarde van `server.port=xxxx` naar de gewenste port.
  
