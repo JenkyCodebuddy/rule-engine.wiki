@@ -14,3 +14,5 @@ De verbinding met de database wordt geconfigureerd door de volgende regels:
 Om verbinding te maken met een andere database moet de regel `localhost:3306/ICTLABDB` veranderd worden. Het formaat van deze URL is: `ipadress:port/naamvandedatabase`
 
 Daarnaast moeten de juiste credentials ingevuld worden bij `user` en `password`.
+
+Zodra de REST API verbinding maakt met de database, zorgt hibernate ervoor dat alle tabellen worden aangemaakt. Er hoeft dus niet vooraf een .sql file gerunned te worden op de database. 
