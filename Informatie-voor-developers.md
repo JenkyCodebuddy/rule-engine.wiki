@@ -2,7 +2,7 @@ Hier zal informatie verteld worden die van belang is voor developers die mogelij
 
 ## Spring boot
 
-De REST API is ontwikkeld in spring boot. Een handige tutorial om op gang te komen met spring boot kan [hier](https://spring.io/guides/gs/actuator-service/) worden gevonden.
+De REST API is ontwikkeld in spring boot. Een handige tutorial om op gang te komen met spring boot kan [hier](https://spring.io/guides/gs/actuator-service/) worden gevonden. De configuratie van spring is te vinden in _src/main/resources/spring.xml_.
 
 ## Hibernate
 
