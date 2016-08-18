@@ -1,8 +1,8 @@
-Dit is de wiki voor de Rest API van CodeBuddy. 
+Dit is de wiki voor de REST API van CodeBuddy. 
 
 ### Doel
 
-De Rest API kan benaderd worden via POST en GET requests. Aan de hand van deze requests zorgt de REST API ervoor dat er data uit de database wordt gehaald. Deze data wordt vervolgens omgezet naar JSON en weergegeven.
+De REST API kan benaderd worden via POST en GET requests. Aan de hand van deze requests zorgt de REST API ervoor dat er data uit de database wordt gehaald. Deze data wordt vervolgens omgezet naar JSON en weergegeven.
 
 ### Scope
 
