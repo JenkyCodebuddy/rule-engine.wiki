@@ -1,1 +1,1 @@
-Copyright Jenky 2016
+© Jenky 2016
