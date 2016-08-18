@@ -1,18 +1,13 @@
 # Wiki navigation
 * [Homepage][home]
-* [Apply][apply]
-* [Requirements][requirements]<br />
-&nbsp;1. [Hardware][requirementshardware]<br />
-&nbsp;2. [Software][requirementssoftware]<br />
-* [Systeem][systeem]<br />
-&nbsp;1. [Opzetten server][server]<br />
-&nbsp;2. [Opzetten game][opzettengame]<br />
-&nbsp;3. [Website][website]<br />
-&nbsp;4. [APK ][apk]<br />
+* [Wat is CodeBuddy][codebuddy]
+* [Het starten van de REST API][start]
+* [Het benaderen van de REST API][benaderen]
 
 [home]: https://github.com/JenkyCodebuddy/rule-engine/wiki
-[apply]: https://github.com/rbougrine/hplab/wiki/Apply
-[requirements]:https://github.com/rbougrine/hplab/wiki/Requirments
+[codebuddy]: https://github.com/JenkyCodebuddy/rule-engine/wiki/CodeBuddy
+[start]: https://github.com/JenkyCodebuddy/rule-engine/wiki/Starten-van-de-REST-API
+[benaderen]: https://github.com/JenkyCodebuddy/rule-engine/wiki/Benaderen-van-de-REST-API
 [requirementshardware]: https://github.com/rbougrine/hplab/wiki/Requirments
 [requirementssoftware]: https://github.com/rbougrine/hplab/wiki/Software
 [systeem]: https://github.com/rbougrine/hplab/wiki/Server
