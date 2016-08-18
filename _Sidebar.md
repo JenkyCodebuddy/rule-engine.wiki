@@ -1,8 +1,8 @@
 # Wiki navigation
-* [Homepage][home]
-* [Wat is CodeBuddy][codebuddy]
-* [Het starten van de REST API][start]
-* [Het benaderen van de REST API][benaderen]
+[Homepage][home]
+[Wat is CodeBuddy][codebuddy]
+[Het starten van de REST API][start]
+[Het benaderen van de REST API][benaderen]
 
 [home]: https://github.com/JenkyCodebuddy/rule-engine/wiki
 [codebuddy]: https://github.com/JenkyCodebuddy/rule-engine/wiki/CodeBuddy
