@@ -1,5 +1,3 @@
-# Lokaal
-
 De REST api kan lokaal gestart worden op drie manieren:
 * StartApplication
 * Maven
