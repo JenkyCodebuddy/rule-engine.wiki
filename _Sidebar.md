@@ -1,7 +1,7 @@
 # Wiki navigation
-*[Homepage][home] <br>
-*[Wat is CodeBuddy][codebuddy] <br>
-*Getting started <br>
+* [Homepage][home] <br>
+* [Wat is CodeBuddy][codebuddy] <br>
+* Getting started <br>
 &nbsp;1. [Het downloaden van de REST API][downloaden]<br/> 
 &nbsp;2. [Het configureren van de database verbinding][database]<br>
 &nbsp;3. [Het starten van de REST API][start] <br>
